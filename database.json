@@ -5838,5 +5838,15 @@
         "epss": null,
         "risk_score": null,
         "risk_band": null
+    },
+    {
+        "date": "2026-11-29 15:28 UTC",
+        "content": "\ud83d\udfe1 \ud83d\udd35 A third\u2011party breach exposed 3.7\u202fmillion New\u202fBalance Japan online\u2011store customers. Their data is now public. via BleepingComputer #cybersecurity #dataBreach",
+        "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+        "cve": null,
+        "kev": null,
+        "epss": null,
+        "risk_score": null,
+        "risk_band": null
     }
 ]

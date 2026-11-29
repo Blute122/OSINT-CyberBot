@@ -1047,3 +1047,4 @@ https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html
 https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html
 https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/
 https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html
+https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/
