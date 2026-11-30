@@ -1602,5 +1602,19 @@
         "source_url": "https://www.darkreading.com/cyberattacks-data-breaches/ai-agents-flaw-discovery-root-access-11-minutes"
       }
     ]
+  },
+  "greedyrat": {
+    "aliases": [
+      "GreedyRat"
+    ],
+    "first_seen": "2026-11-30 19:00 UTC",
+    "campaigns": [
+      {
+        "target": "Android TV boxes",
+        "date": "2026-11-30 19:00 UTC",
+        "summary": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+        "source_url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html"
+      }
+    ]
   }
 }

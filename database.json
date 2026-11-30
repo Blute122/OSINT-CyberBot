@@ -5848,5 +5848,15 @@
         "epss": null,
         "risk_score": null,
         "risk_band": null
+    },
+    {
+        "date": "2026-11-30 19:00 UTC",
+        "content": "\ud83d\udfe0 GreedyRat botnet hijacks Android TV boxes to sell bandwidth via legit apps like Pawns.app, Honeygain, Repocket, targeting home users via The Hacker News #CyberThreat #Botnet",
+        "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+        "cve": null,
+        "kev": null,
+        "epss": null,
+        "risk_score": null,
+        "risk_band": null
     }
 ]
