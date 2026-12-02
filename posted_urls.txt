@@ -1051,3 +1051,11 @@ https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-
 https://isc.sans.edu/diary/rss/33556
 https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html
 https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html
+https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/
+https://unit42.paloaltonetworks.com/black-october/
+https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks
+https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool
+https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/
+https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/
+https://isc.sans.edu/diary/rss/33566
+https://cyberscoop.com/cisa-guide-agentic-offensive-frameworks-ai-cyberattacks/
