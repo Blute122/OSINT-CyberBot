@@ -1059,3 +1059,6 @@ https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-a
 https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/
 https://isc.sans.edu/diary/rss/33566
 https://cyberscoop.com/cisa-guide-agentic-offensive-frameworks-ai-cyberattacks/
+https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html
+https://isc.sans.edu/diary/rss/33546
+https://isc.sans.edu/diary/rss/33572
