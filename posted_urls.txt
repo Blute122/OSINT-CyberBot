@@ -1062,3 +1062,6 @@ https://cyberscoop.com/cisa-guide-agentic-offensive-frameworks-ai-cyberattacks/
 https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html
 https://isc.sans.edu/diary/rss/33546
 https://isc.sans.edu/diary/rss/33572
+https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/
+https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/
+https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/

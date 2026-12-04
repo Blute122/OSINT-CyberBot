@@ -5858,5 +5858,15 @@
         "epss": null,
         "risk_score": null,
         "risk_band": null
+    },
+    {
+        "date": "2026-12-04 14:43 UTC",
+        "content": "\ud83d\udfe0 Acquia data breach exposed customer credentials, urging revocation and reissue. Customers at risk. via SecurityWeek #databreach #cloudsecurity",
+        "url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
+        "cve": null,
+        "kev": null,
+        "epss": null,
+        "risk_score": null,
+        "risk_band": null
     }
 ]
