@@ -5868,5 +5868,15 @@
         "epss": null,
         "risk_score": null,
         "risk_band": null
+    },
+    {
+        "date": "2026-12-05 15:31 UTC",
+        "content": "\ud83d\udd34 Veeam's Service Provider Console hit by active attacks exploiting CVE-2026-58072 (CVSS: Score Pending) [EPSS: 0.5%], allowing attackers to write arbitrary files. Enterprises using Veeam at risk. via The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+        "cve": "CVE-2026-58072",
+        "kev": false,
+        "epss": 0.00474,
+        "risk_score": 16,
+        "risk_band": "low"
     }
 ]

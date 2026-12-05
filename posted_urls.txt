@@ -1065,3 +1065,6 @@ https://isc.sans.edu/diary/rss/33572
 https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/
 https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/
 https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/
+https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html
+https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html
+https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html

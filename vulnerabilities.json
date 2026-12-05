@@ -1329,5 +1329,26 @@
     "epss": null,
     "risk_score": 15,
     "risk_band": "low"
+  },
+  "CVE-2026-58072": {
+    "first_seen": "2026-12-05 15:31 UTC",
+    "product": "Veeam Service Provider Console",
+    "status_timeline": [
+      {
+        "date": "2026-12-05 15:31 UTC",
+        "status": "disclosed",
+        "summary": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+        "source_url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
+      }
+    ],
+    "related_posts": [
+      "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
+    ],
+    "last_updated": "2026-12-05 15:31 UTC",
+    "cvss": "Score Pending",
+    "kev": false,
+    "epss": 0.00474,
+    "risk_score": 16,
+    "risk_band": "low"
   }
 }
