@@ -1068,3 +1068,5 @@ https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-ris
 https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html
 https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html
 https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html
+https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/
+https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/
