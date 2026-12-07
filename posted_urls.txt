@@ -1070,3 +1070,4 @@ https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html
 https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html
 https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/
 https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/
+https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html

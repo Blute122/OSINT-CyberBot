@@ -5888,5 +5888,15 @@
         "epss": null,
         "risk_score": null,
         "risk_band": null
+    },
+    {
+        "date": "2026-12-07 19:06 UTC",
+        "content": "\ud83d\udfe0 AI\u2011assisted hacker stole ~9,000 MFA secrets from Apereo CAS servers using LLM\u2011guided attacks. Victims include multiple organizations. via The Hacker News #Cybersecurity #APT",
+        "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+        "cve": null,
+        "kev": null,
+        "epss": null,
+        "risk_score": null,
+        "risk_band": null
     }
 ]
