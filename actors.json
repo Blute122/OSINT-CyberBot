@@ -125,6 +125,12 @@
         "date": "2026-11-13 14:30 UTC",
         "summary": "Attackers in Binance Breach Targeted Known Weakness, Missing Controls",
         "source_url": "https://www.darkreading.com/cybersecurity-operations/attackers-binance-breach-targeted-weakness-missing-controls"
+      },
+      {
+        "target": "HashiCorp software releases",
+        "date": "2026-12-08 18:10 UTC",
+        "summary": "HashiCorp Restricts Software Releases Following Cyberattack",
+        "source_url": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/"
       }
     ]
   },

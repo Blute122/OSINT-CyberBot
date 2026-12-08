@@ -1071,3 +1071,9 @@ https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html
 https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/
 https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/
 https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html
+https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/
+https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/
+https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/
+https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/
+https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/
+https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/

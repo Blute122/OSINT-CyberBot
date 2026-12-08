@@ -5898,5 +5898,15 @@
         "epss": null,
         "risk_score": null,
         "risk_band": null
+    },
+    {
+        "date": "2026-12-08 18:10 UTC",
+        "content": "\ud83d\udfe0 Attackers hijacked HashiCorp bot accounts to steal secrets that could sign releases. HashiCorp has now restricted software releases. via SecurityWeek #HashiCorp #Cybersecurity",
+        "url": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/",
+        "cve": null,
+        "kev": null,
+        "epss": null,
+        "risk_score": null,
+        "risk_band": null
     }
 ]
