@@ -1077,3 +1077,6 @@ https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-mil
 https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/
 https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/
 https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/
+https://cyberscoop.com/fisa-section-702-reauthorization-congress-jay-clayton-trump/
+https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html
+https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html

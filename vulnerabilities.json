@@ -1350,5 +1350,26 @@
     "epss": 0.00474,
     "risk_score": 16,
     "risk_band": "low"
+  },
+  "CVE-2026-136270": {
+    "first_seen": "2026-12-09 20:45 UTC",
+    "product": "glibc on Ubuntu and Debian",
+    "status_timeline": [
+      {
+        "date": "2026-12-09 20:45 UTC",
+        "status": "disclosed",
+        "summary": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+        "source_url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html"
+      }
+    ],
+    "related_posts": [
+      "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html"
+    ],
+    "last_updated": "2026-12-09 20:45 UTC",
+    "cvss": 7.8,
+    "kev": false,
+    "epss": 0.00144,
+    "risk_score": 37,
+    "risk_band": "medium"
   }
 }

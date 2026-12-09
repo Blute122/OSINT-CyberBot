@@ -5908,5 +5908,15 @@
         "epss": null,
         "risk_score": null,
         "risk_band": null
+    },
+    {
+        "date": "2026-12-09 20:45 UTC",
+        "content": "\ud83d\udfe0 Vulnerability in glibc could let local attackers elevate privileges on Ubuntu and Debian via setuid programs. Fixes already released. via The Hacker News",
+        "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+        "cve": "CVE-2026-136270",
+        "kev": false,
+        "epss": 0.00144,
+        "risk_score": 37,
+        "risk_band": "medium"
     }
 ]
