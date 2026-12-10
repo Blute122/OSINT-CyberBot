@@ -5918,5 +5918,15 @@
         "epss": 0.00144,
         "risk_score": 37,
         "risk_band": "medium"
+    },
+    {
+        "date": "2026-12-10 22:29 UTC",
+        "content": "\ud83d\udfe0 TurnTag malware is hijacking water utility control systems, changing values in Rockwell Automation controllers. U.S. water plants at risk via BleepingComputer #WaterSecurity #ICS",
+        "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
+        "cve": null,
+        "kev": null,
+        "epss": null,
+        "risk_score": null,
+        "risk_band": null
     }
 ]

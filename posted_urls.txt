@@ -1080,3 +1080,6 @@ https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyb
 https://cyberscoop.com/fisa-section-702-reauthorization-congress-jay-clayton-trump/
 https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html
 https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html
+https://isc.sans.edu/diary/rss/33600
+https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/
+https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/
