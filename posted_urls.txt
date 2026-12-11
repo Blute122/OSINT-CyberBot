@@ -1083,3 +1083,5 @@ https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html
 https://isc.sans.edu/diary/rss/33600
 https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/
 https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/
+https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4
+https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys
