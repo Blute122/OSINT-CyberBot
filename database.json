@@ -5938,5 +5938,15 @@
         "epss": null,
         "risk_score": null,
         "risk_band": null
+    },
+    {
+        "date": "2026-12-12 22:00 UTC",
+        "content": "\ud83d\udfe0 Fenris Creations exposed player identities in a data breach, linking in\u2011game characters to real names. via BleepingComputer #gaming #breach",
+        "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+        "cve": null,
+        "kev": null,
+        "epss": null,
+        "risk_score": null,
+        "risk_band": null
     }
 ]
