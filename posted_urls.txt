@@ -1087,3 +1087,5 @@ https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomwar
 https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys
 https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/
 https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/
+https://unit42.paloaltonetworks.com/booba-project-extortion/
+https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks
