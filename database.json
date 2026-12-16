@@ -5968,5 +5968,15 @@
         "epss": null,
         "risk_score": null,
         "risk_band": null
+    },
+    {
+        "date": "2026-12-16 17:06 UTC",
+        "content": "\ud83d\udd34 \ud83d\udfe0 FortiWeb admins hit by exploitation of CVE-2026-142383 (CVSS: 9.8/10) [EPSS: 2.5%], giving attackers control, TLS keys and stored credentials. Huge risk to Fortinet customers via SecurityWeek #FortiWeb #Cybersecurity",
+        "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
+        "cve": "CVE-2026-142383",
+        "kev": false,
+        "epss": 0.02469,
+        "risk_score": 45,
+        "risk_band": "medium"
     }
 ]

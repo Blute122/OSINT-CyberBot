@@ -1371,5 +1371,26 @@
     "epss": 0.00144,
     "risk_score": 37,
     "risk_band": "medium"
+  },
+  "CVE-2026-142383": {
+    "first_seen": "2026-12-16 17:06 UTC",
+    "product": "FortiWeb",
+    "status_timeline": [
+      {
+        "date": "2026-12-16 17:06 UTC",
+        "status": "patched",
+        "summary": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
+        "source_url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/"
+      }
+    ],
+    "related_posts": [
+      "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/"
+    ],
+    "last_updated": "2026-12-16 17:06 UTC",
+    "cvss": 9.8,
+    "kev": false,
+    "epss": 0.02469,
+    "risk_score": 45,
+    "risk_band": "medium"
   }
 }
