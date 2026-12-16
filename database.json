@@ -5958,5 +5958,15 @@
         "epss": null,
         "risk_score": null,
         "risk_band": null
+    },
+    {
+        "date": "2026-12-16 02:14 UTC",
+        "content": "\ud83d\udfe0 Hackers spoofed over 100 brands by chaining Microsoft 365 features, sending millions of phishing emails. Microsoft 365 users at risk. via Dark Reading",
+        "url": "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
+        "cve": null,
+        "kev": null,
+        "epss": null,
+        "risk_score": null,
+        "risk_band": null
     }
 ]
