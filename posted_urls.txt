@@ -1096,3 +1096,6 @@ https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-mic
 https://cyberscoop.com/four-states-sue-openai-anthropic-google-deepseek-ai-hacking-safeguards/
 https://cyberscoop.com/unit-42-com-extortion-group-inception-artex-ai-framework/
 https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/
+https://cyberscoop.com/citizen-lab-candiru-vibecoding-ai-wechat-zero-click-exploit/
+https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/
+https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/

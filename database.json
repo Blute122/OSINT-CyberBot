@@ -5978,5 +5978,15 @@
         "epss": 0.02469,
         "risk_score": 45,
         "risk_band": "medium"
+    },
+    {
+        "date": "2026-12-17 12:54 UTC",
+        "content": "\ud83d\udfe0 Attackers are exploiting a high\u2011severity flaw in Windows HTTP.sys, now that Microsoft has patched it. Victims include Windows users on IIS servers. via BleepingComputer #cybersecurity #Windows",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+        "cve": null,
+        "kev": null,
+        "epss": null,
+        "risk_score": null,
+        "risk_band": null
     }
 ]
