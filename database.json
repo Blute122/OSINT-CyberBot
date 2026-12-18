@@ -5988,5 +5988,15 @@
         "epss": null,
         "risk_score": null,
         "risk_band": null
+    },
+    {
+        "date": "2026-12-18 12:34 UTC",
+        "content": "\ud83d\udd34 Ping Identity PingAM hit by CVE-2026-133146 (CVSS: Score Pending) [CISA KEV: ACTIVELY EXPLOITED] exploit; attackers can bypass input checks to gain unauthorized access. Organizations using PingAM are at risk via The Hacker News #cybersecurity #PingAM",
+        "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+        "cve": "CVE-2026-133146",
+        "kev": true,
+        "epss": null,
+        "risk_score": 85,
+        "risk_band": "critical"
     }
 ]

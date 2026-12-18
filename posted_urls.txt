@@ -1099,3 +1099,5 @@ https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under
 https://cyberscoop.com/citizen-lab-candiru-vibecoding-ai-wechat-zero-click-exploit/
 https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/
 https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/
+https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html
+https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html

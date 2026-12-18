@@ -1392,5 +1392,26 @@
     "epss": 0.02469,
     "risk_score": 45,
     "risk_band": "medium"
+  },
+  "CVE-2026-133146": {
+    "first_seen": "2026-12-18 12:34 UTC",
+    "product": "Ping Identity PingAM",
+    "status_timeline": [
+      {
+        "date": "2026-12-18 12:34 UTC",
+        "status": "actively_exploited",
+        "summary": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+        "source_url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+      }
+    ],
+    "related_posts": [
+      "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+    ],
+    "last_updated": "2026-12-18 12:34 UTC",
+    "cvss": "Score Pending",
+    "kev": true,
+    "epss": null,
+    "risk_score": 85,
+    "risk_band": "critical"
   }
 }
