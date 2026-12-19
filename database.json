@@ -5998,5 +5998,15 @@
         "epss": null,
         "risk_score": 85,
         "risk_band": "critical"
+    },
+    {
+        "date": "2026-12-19 11:55 UTC",
+        "content": "\ud83d\udd34 Critical Linux kernel flaw can be triggered via a single TCP connection, bypassing Multipath TCP. Google Project Zero shows the risk for all Linux servers. via The Hacker News",
+        "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+        "cve": null,
+        "kev": null,
+        "epss": null,
+        "risk_score": null,
+        "risk_band": null
     }
 ]

@@ -1101,3 +1101,4 @@ https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-
 https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/
 https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html
 https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html
+https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html
