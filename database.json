@@ -6008,5 +6008,15 @@
         "epss": null,
         "risk_score": null,
         "risk_band": null
+    },
+    {
+        "date": "2026-12-20 12:02 UTC",
+        "content": "\ud83d\udfe0 Mitel\u2019s MiCollab faces eight critical flaws that could let attackers hijack sessions and steal data. Federal agencies urged to patch within three days. via SecurityWeek",
+        "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+        "cve": null,
+        "kev": null,
+        "epss": null,
+        "risk_score": null,
+        "risk_band": null
     }
 ]
