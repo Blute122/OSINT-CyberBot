@@ -6018,5 +6018,15 @@
         "epss": null,
         "risk_score": null,
         "risk_band": null
+    },
+    {
+        "date": "2026-12-21 14:59 UTC",
+        "content": "\ud83d\udfe0 \ud83d\udd34 Nestl\u00e9 exposed 1M user emails after breach. Attackers accessed sensitive data. via BleepingComputer #Nestl\u00e9 #Cybersecurity",
+        "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+        "cve": null,
+        "kev": null,
+        "epss": null,
+        "risk_score": null,
+        "risk_band": null
     }
 ]

@@ -1103,3 +1103,10 @@ https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html
 https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html
 https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html
 https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/
+https://isc.sans.edu/diary/rss/33644
+https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control
+https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call
+https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix
+https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience
+https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks
+https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/
