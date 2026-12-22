@@ -6028,5 +6028,15 @@
         "epss": null,
         "risk_score": null,
         "risk_band": null
+    },
+    {
+        "date": "2026-12-22 13:53 UTC",
+        "content": "\ud83d\udfe0 Ivanti has shut down its ITSM cloud services after an AI\u2011driven cyberattack hit its Washington data center. The move stops further spread. via BleepingComputer #cybersecurity #Ivanti",
+        "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+        "cve": null,
+        "kev": null,
+        "epss": null,
+        "risk_score": null,
+        "risk_band": null
     }
 ]
