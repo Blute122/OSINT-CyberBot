@@ -6038,5 +6038,15 @@
         "epss": null,
         "risk_score": null,
         "risk_band": null
+    },
+    {
+        "date": "2026-12-23 13:38 UTC",
+        "content": "\ud83d\udfe0 DNSSEC flaw lets attackers forge DNS responses in BIND, Knot Resolver and PowerDNS Recursor, breaking authentication on non\u2011existent domains. Big risk for global resolvers. via The Hacker News",
+        "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+        "cve": null,
+        "kev": null,
+        "epss": null,
+        "risk_score": null,
+        "risk_band": null
     }
 ]

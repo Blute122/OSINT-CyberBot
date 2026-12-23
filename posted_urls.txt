@@ -1112,3 +1112,5 @@ https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-e
 https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/
 https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/
 https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/
+https://isc.sans.edu/diary/rss/33650
+https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html
