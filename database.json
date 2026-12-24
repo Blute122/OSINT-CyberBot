@@ -6048,5 +6048,15 @@
         "epss": null,
         "risk_score": null,
         "risk_band": null
+    },
+    {
+        "date": "2026-12-24 13:43 UTC",
+        "content": "\ud83d\udfe0 New malicious Hugging Face repos with pickle payloads target AI model infra. Attackers use crafted model files to breach systems. via The Hacker News #AIsecurity #Cybercrime",
+        "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+        "cve": null,
+        "kev": null,
+        "epss": null,
+        "risk_score": null,
+        "risk_band": null
     }
 ]

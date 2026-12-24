@@ -1114,3 +1114,4 @@ https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-adm
 https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/
 https://isc.sans.edu/diary/rss/33650
 https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html
+https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html
