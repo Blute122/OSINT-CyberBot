@@ -1622,5 +1622,19 @@
         "source_url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html"
       }
     ]
+  },
+  "lazarus group": {
+    "aliases": [
+      "Lazarus Group"
+    ],
+    "first_seen": "2026-12-25 13:36 UTC",
+    "campaigns": [
+      {
+        "target": "BLINDINGCAN backdoor",
+        "date": "2026-12-25 13:36 UTC",
+        "summary": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+        "source_url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
+      }
+    ]
   }
 }

@@ -1115,3 +1115,4 @@ https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-enviro
 https://isc.sans.edu/diary/rss/33650
 https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html
 https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html
+https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html

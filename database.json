@@ -6058,5 +6058,15 @@
         "epss": null,
         "risk_score": null,
         "risk_band": null
+    },
+    {
+        "date": "2026-12-25 13:36 UTC",
+        "content": "\ud83d\udfe0 New Lazarus backdoor BLINDINGCAN targets a Japanese machine, now using X25519, ChaCha20, and LZMA. Via The Hacker News #CyberSecurity #ThreatIntelligence",
+        "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+        "cve": null,
+        "kev": null,
+        "epss": null,
+        "risk_score": null,
+        "risk_band": null
     }
 ]
