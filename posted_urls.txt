@@ -1116,3 +1116,5 @@ https://isc.sans.edu/diary/rss/33650
 https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html
 https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html
 https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html
+https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats
+https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html

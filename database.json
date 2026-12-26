@@ -6068,5 +6068,15 @@
         "epss": null,
         "risk_score": null,
         "risk_band": null
+    },
+    {
+        "date": "2026-12-26 12:53 UTC",
+        "content": "\ud83d\udfe0 Huge data breach at Nexi: attackers stole card details and CVVs from ~42,000 transactions. Italian payments group is affected. via The Hacker News",
+        "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+        "cve": null,
+        "kev": null,
+        "epss": null,
+        "risk_score": null,
+        "risk_band": null
     }
 ]
