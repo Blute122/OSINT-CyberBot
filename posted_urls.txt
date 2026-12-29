@@ -1121,3 +1121,5 @@ https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html
 https://isc.sans.edu/diary/rss/33656
 https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/
 https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/
+https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/
+https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/
