@@ -1123,3 +1123,4 @@ https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/
 https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/
 https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/
 https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/
+https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/
