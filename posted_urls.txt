@@ -1124,3 +1124,5 @@ https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-use
 https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/
 https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/
 https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/
+https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026
+https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html

@@ -6108,5 +6108,15 @@
         "epss": null,
         "risk_score": null,
         "risk_band": null
+    },
+    {
+        "date": "2026-12-31 14:23 UTC",
+        "content": "\ud83d\udfe0 GitHub discovered a flaw that could let attackers hijack CI/CD Actions workflows. The company issued a patch to stop potential misuse. #GitHubSecurity #DevOps via The Hacker News",
+        "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+        "cve": null,
+        "kev": null,
+        "epss": null,
+        "risk_score": null,
+        "risk_band": null
     }
 ]
