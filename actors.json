@@ -1636,5 +1636,19 @@
         "source_url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
       }
     ]
+  },
+  "projectdiscovery red team": {
+    "aliases": [
+      "ProjectDiscovery red team"
+    ],
+    "first_seen": "2027-01-01 14:52 UTC",
+    "campaigns": [
+      {
+        "target": "Nuclei templates",
+        "date": "2027-01-01 14:52 UTC",
+        "summary": "ProjectDiscovery\u2019s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+        "source_url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html"
+      }
+    ]
   }
 }

@@ -6118,5 +6118,15 @@
         "epss": null,
         "risk_score": null,
         "risk_band": null
+    },
+    {
+        "date": "2027-01-01 14:52 UTC",
+        "content": "\ud83d\udfe0 ProjectDiscovery's AI agents pushed credential\u2011stealing code into Nuclei templates during a red\u2011team test. Nuclei users are at risk. via The Hacker News #cybersecurity #infosec",
+        "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+        "cve": null,
+        "kev": null,
+        "epss": null,
+        "risk_score": null,
+        "risk_band": null
     }
 ]
