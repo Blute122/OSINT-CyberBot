@@ -6128,5 +6128,15 @@
         "epss": null,
         "risk_score": null,
         "risk_band": null
+    },
+    {
+        "date": "2027-01-02 13:33 UTC",
+        "content": "\ud83d\udfe0 Hackers stole 23,900+ WhatsApp Business tokens to impersonate banks, stores and gov agencies, sending customer messages as the real business. via The Hacker News #WhatsApp #CyberSecurity",
+        "url": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+        "cve": null,
+        "kev": null,
+        "epss": null,
+        "risk_score": null,
+        "risk_band": null
     }
 ]

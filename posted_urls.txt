@@ -1129,3 +1129,5 @@ https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html
 https://isc.sans.edu/diary/rss/33666
 https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html
 https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html
+https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html
+https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html
